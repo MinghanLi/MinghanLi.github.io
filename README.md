@@ -6,3 +6,4 @@ Source for https://minghanli.github.io. Plain HTML/CSS, served by GitHub Pages.
 - `publications.html` — publication list (thumbnails in `images/pubs/`)
 - `teaching.html` — teaching
 - `life.html` — photos (`images/life/`)
+- `files/MinghanLi-CV.pdf` — CV linked from the homepage
