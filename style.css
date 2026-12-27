@@ -224,6 +224,22 @@ p {
   color: var(--accent-dark);
 }
 
+/* Same category colors as the MAI Lab news */
+.tag-paper {
+  background: #fdeaea;
+  color: #c62828;
+}
+
+.tag-service {
+  background: #e8effa;
+  color: #1f5fbf;
+}
+
+.tag-funding {
+  background: #e8f3e9;
+  color: #2e7d32;
+}
+
 .timeline {
   margin: 0;
   padding: 0;
